@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root{color-scheme:dark;--bg:#080a0b;--panel:#11171b;--line:#414347;--lime:#9ff4ff;--orange:#d6b46e;--muted:#bac3c5;--text:#f3f4ef}
+*{box-sizing:border-box}html{scroll-padding-top:20px}body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.5 'DM Sans',sans-serif}
+[hidden]{display:none!important}header,main,footer{max-width:1220px;margin:auto;padding-inline:clamp(16px,4vw,52px)}
+a{color:var(--lime);text-underline-offset:.2em}a:hover{color:white}button,input,select,textarea{font:inherit;accent-color:var(--lime)}
+button,.button,.file-label,.theme-import,select,textarea,input[type=text]{border:1px solid var(--line);border-radius:7px;background:#171e22;color:var(--text)}
+button,.button,.file-label,.theme-import{cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:.45rem;min-height:40px;padding:.55rem .85rem;font-weight:600}
+button:hover:enabled,.button:hover,.file-label:hover{border-color:var(--lime)}button:disabled{opacity:.48;cursor:default}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,textarea:focus-visible,canvas:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.primary{background:var(--lime);color:#082129;border-color:var(--lime)}header,footer,nav,.brand,.small-actions,.check,.color-label{display:flex;align-items:center}
+header{justify-content:space-between;gap:1.3rem;padding-block:18px;border-bottom:1px solid var(--line);background:#080a0bdc}.brand{gap:.65rem;color:var(--text);font-weight:700;letter-spacing:.06em;white-space:nowrap;text-decoration:none}
+nav,.small-actions{gap:.65rem;flex-wrap:wrap}nav a{color:var(--muted);text-decoration:none;padding:.35rem}nav a:hover{color:var(--lime)}
+.install-counter{text-align:right;font-size:.75rem;letter-spacing:.08em;color:var(--orange)}.install-counter strong{display:block;font-size:1.1rem}
+#radar-background{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:-1;opacity:.88}
+section{margin-block:2.5rem}.section-heading{margin-bottom:1.25rem}.section-heading p,.hint,.purchase-disclosure,small{color:var(--muted)}
+h1,h2,h3,legend{line-height:1.12}h1,h2{font-family:'Barlow Condensed',Impact,sans-serif;margin:0;text-wrap:balance}
+h1{max-width:10em;font-size:clamp(3rem,7vw,6.4rem);letter-spacing:-.025em}h2{font-size:clamp(2.25rem,4vw,3.5rem)}
+#install>.section-heading{padding-block:clamp(20px,4vw,58px);max-width:650px}p{max-width:80ch}#install>.section-heading p{max-width:46ch;font-size:1.08rem}
+.install-help,.waveshare-model-help,.install-panel,.hardware-table,.studio,.hardware-comparison,#connection-help,#clock-sync-panel,.theme-workspace fieldset{background:#101519f5;border:1px solid var(--line);border-radius:10px}
+.install-help,.waveshare-model-help,#connection-help,.hardware-comparison{padding:.8rem 1.05rem;margin:.8rem 0}summary{cursor:pointer;color:var(--orange);font-weight:600}
+.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:9px}
+.board{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;background:#0f161bec;min-width:0;padding:1rem;gap:.35rem}
+.board span,.board small{font-size:.875rem;line-height:1.35;overflow-wrap:anywhere}.board>b{font-size:1.03rem}.board .device-outline{color:var(--orange);font:600 .86rem 'DM Sans',sans-serif;letter-spacing:.03em}
+.board[aria-pressed=true]{border-color:var(--lime);box-shadow:inset 3px 0 var(--lime);background:#11262d}.board[aria-pressed=true] b{color:var(--lime)}a.board{text-decoration:none}
+.install-panel,.studio{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(16px,3vw,42px);padding:clamp(16px,3vw,32px);margin-top:1rem}
+.install-panel>div,.studio-controls{min-width:0}.install-panel aside{margin:.75rem 0}.check,.color-label{gap:.6rem;margin:.6rem 0}
+select,textarea,input[type=text]{padding:.5rem;max-width:100%}input[type=range],textarea,progress{width:100%}progress{accent-color:var(--lime);display:block;margin:.8rem 0}
+.install-panel select,.studio-controls select{display:block;margin:.5rem 0}.driver-links{padding-left:1.2rem}.driver-links span{display:block;color:var(--muted)}.recovery-list dt{font-weight:700}.recovery-list dd{margin:.3rem 0 1rem}
+#clock-sync-panel{padding:clamp(16px,3vw,32px)}#clock-sync-panel .section-heading{margin-bottom:.65rem}.hardware-table{overflow-x:auto}
+table{border-collapse:collapse;width:100%}th,td{padding:.65rem 1rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}th{color:var(--orange)}.hardware-comparison summary{padding:.35rem}
+.studio{grid-template-columns:minmax(0,.85fr) minmax(0,1fr)}.preview-wrap{text-align:center;min-width:0}.badge-canvas-wrap{position:relative;max-width:420px;margin:1.1rem auto}
+.badge-canvas-wrap canvas,#theme-preview{display:block;width:100%;aspect-ratio:1;border-radius:50%;outline:2px solid #6d5b38;box-shadow:0 0 0 7px #080a0b,0 0 0 8px #d6b46e;touch-action:none}
+#preview-guides{position:absolute;inset:0;outline:none;box-shadow:none;pointer-events:none}#badge-drop.drag-over{outline:2px dashed var(--lime)}.pill{color:var(--orange);font-size:.85rem}
+.studio-controls>label:not(.check):not(.color-label),.theme-controls label:not(.check){display:block;margin:.65rem 0}.file-label,.theme-import{position:relative;overflow:hidden}.file-label input,.theme-import input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}.file-label:focus-within,.theme-import:focus-within{outline:2px solid var(--lime)}
+.position-details{margin:1rem 0}.small-actions{margin:.5rem 0}.guide-toggle{justify-content:center}.text-link{background:transparent;color:var(--lime)}footer{border-top:1px solid var(--line);gap:1.25rem;padding-block:1.5rem;flex-wrap:wrap;color:var(--muted)}footer span{margin-right:auto}
+@media(max-width:800px){header{flex-wrap:wrap;gap:.65rem}.install-counter{margin-left:auto}nav{order:3;width:100%}.install-panel,.studio{grid-template-columns:minmax(0,1fr)}.boards{grid-template-columns:repeat(2,minmax(0,1fr))}.board{padding:.75rem}.theme-workspace>*{min-width:0}#radar-background{opacity:.63}}
+@media(max-width:360px){.boards{grid-template-columns:1fr}}
